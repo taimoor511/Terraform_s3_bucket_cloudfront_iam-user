@@ -1,0 +1,1 @@
+terraform output iam_secret_access_key
